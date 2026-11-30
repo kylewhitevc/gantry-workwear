@@ -1,4 +1,4 @@
-/* GANTRY: shared behaviour. No dependencies, no trackers. */
+/* GANTRY: shared behavior. No dependencies, no trackers. */
 (function () {
   "use strict";
 
@@ -16,6 +16,10 @@
   // Catalog pages
   var data = window.GANTRY;
   if (!data) return;
+
+  var toSlug = function (s) {
+    return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  };
 
   // Collection index
   var list = document.querySelector("[data-piece-list]");

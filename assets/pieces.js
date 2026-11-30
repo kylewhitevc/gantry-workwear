@@ -195,7 +195,7 @@ window.GANTRY = {
         "Loopback knit, not fleece."
       ],
       care: "Cold wash, dry flat. Loopback holds shape better than fleece.",
-      notes: "Grey is the hardest color to dye evenly. We sample it twice."
+      notes: "Gray is the hardest color to dye evenly. We sample it twice."
     },
     {
       id: "field-shirt-navy",
